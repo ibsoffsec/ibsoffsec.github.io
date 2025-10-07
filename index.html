@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pentest Challenge App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="app">
+    <h1>Pentest Challenge App</h1>
+    <div id="welcome"></div>
+    <div id="loginSection">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <label>Username:</label>
+        <input type="text" id="username" required><br>
+        <label>Password:</label>
+        <input type="password" id="password" required><br>
+        <input type="submit" value="Login">
+      </form>
+      <p id="message" class="error"></p>
+    </div>
+    <div id="profileSection" style="display:none;">
+      <h2>Profile</h2>
+      <p>Username: <span id="profileUsername"></span></p>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

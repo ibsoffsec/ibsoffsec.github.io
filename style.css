@@ -1,0 +1,68 @@
+:root {
+  --bg-color: #f0f2f5;
+  --text-color: #333;
+  --primary: #1e90ff;
+  --error: #c0392b;
+  --card-bg: #fff;
+  --border-radius: 12px;
+  --shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: var(--text-color);
+}
+
+.container {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  color: var(--primary);
+}
+
+form {
+  margin-top: 1rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+input[type="submit"],
+button {
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+input[type="submit"]:hover,
+button:hover {
+  background-color: #187bcd;
+}
+
+.error {
+  color: var(--error);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
